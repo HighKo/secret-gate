@@ -1,3 +1,9 @@
 # Built binaries
 /client
 /secret-gate
+
+# Local Android build and signing material
+/android/build/
+*.jks
+*.keystore
+*.p12

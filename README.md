@@ -1,5 +1,11 @@
 # Secret Gate
 
+**Android approvals in this fork** — [Set up the phone gate](PHONE.md) to approve one 1Password field for a local Mac process on your home Wi-Fi. Each request expires after 90 seconds. The phone holds the signing key and never receives vault contents. This mode uses the separate `phone-gate` command.
+
+## Original Telegram workflow
+
+The rest of this page describes the upstream server and client. Keep these separate from the phone gate. A Telegram server or agent with its own Connect credentials can bypass phone approval.
+
 **Human-in-the-loop secret approval for AI coding agents. Retrieve secrets from 1Password with Telegram-based approval.**
 
 ![CI](https://github.com/johnuopini/secret-gate/actions/workflows/test.yml/badge.svg)
